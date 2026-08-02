@@ -1,9 +1,12 @@
 """
 Hospital Duty Roster Optimizer
-Version 0.2
+Version 1.0
+Part 1
 """
 
 from datetime import date, timedelta
+
+from ortools.sat.python import cp_model
 
 
 class Optimizer:
@@ -13,12 +16,15 @@ class Optimizer:
         self.doctors = doctors
 
         self.year = 2026
-
         self.month = 8
+
+        self.model = cp_model.CpModel()
 
         self.days = []
 
-        self.roster = []
+        self.assign = {}
+
+        self.solution = []
 
     def build_calendar(self):
 
@@ -30,26 +36,26 @@ class Optimizer:
 
             current += timedelta(days=1)
 
-    def create_empty_roster(self):
+    def build_variables(self):
 
-        self.roster = []
+        shifts = ["M", "N"]
 
-        for day in self.days:
+        for d in range(len(self.days)):
 
-            self.roster.append({
+            for doctor in self.doctors:
 
-                "date": day,
+                for shift in shifts:
 
-                "morning": None,
+                    self.assign[(doctor.name, d, shift)] = self.model.NewBoolVar(
 
-                "night": None
+                        f"{doctor.name}_{d}_{shift}"
 
-            })
+                    )
 
     def generate(self):
 
         self.build_calendar()
 
-        self.create_empty_roster()
+        self.build_variables()
 
-        return self.roster
+        return self.assign
