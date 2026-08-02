@@ -1,0 +1,8 @@
+{
+  "year": 2026,
+  "month": 8,
+  "allow_consecutive_nights_if_required": true,
+  "allow_consecutive_mornings": true,
+  "balance_core_doctors": true,
+  "exclude_relief_from_fairness": true
+}

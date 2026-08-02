@@ -2,73 +2,120 @@
   "doctors": [
     {
       "name": "Dr Himanshu",
+      "fairness_group": "core",
+      "gender": "male",
       "morning_only": false,
       "night_only": false,
       "available_from": 1,
       "unavailable": [],
-      "max_consecutive_mornings": 1,
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 1,
-      "preferred_shifts": "both"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 1
     },
     {
       "name": "Dr Garima",
+      "fairness_group": "core",
+      "gender": "female",
       "morning_only": true,
       "night_only": false,
       "available_from": 1,
       "unavailable": [],
-      "max_consecutive_mornings": 1,
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 0,
-      "preferred_shifts": "morning"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 1
     },
     {
       "name": "Dr Ramniwas",
+      "fairness_group": "core",
+      "gender": "male",
       "morning_only": false,
       "night_only": false,
       "available_from": 4,
-      "unavailable": [10, 23],
-      "max_consecutive_mornings": 1,
+      "unavailable": [
+        10,
+        23
+      ],
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 1,
-      "preferred_shifts": "both"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 1
     },
     {
       "name": "Dr LC Yadav",
+      "fairness_group": "core",
+      "gender": "male",
       "morning_only": false,
       "night_only": false,
       "available_from": 1,
       "unavailable": [],
-      "max_consecutive_mornings": 1,
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 1,
-      "preferred_shifts": "both"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 1
     },
     {
       "name": "Dr Umesh",
+      "fairness_group": "core",
+      "gender": "male",
       "morning_only": false,
       "night_only": false,
       "available_from": 11,
       "unavailable": [],
-      "max_consecutive_mornings": 1,
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 1,
-      "preferred_shifts": "both"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 1
     },
     {
       "name": "Dr Pratiksha",
+      "fairness_group": "relief",
+      "gender": "female",
       "morning_only": true,
       "night_only": false,
       "available_from": 1,
-      "unavailable": [3, 4, 5, 7, 8, 10, 14, 17, 19, 20, 21, 28, 29, 30, 31],
-      "max_consecutive_mornings": 1,
+      "unavailable": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        14,
+        17,
+        19,
+        20,
+        21,
+        28,
+        29,
+        30,
+        31
+      ],
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 0,
-      "preferred_shifts": "morning"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 2
     },
     {
       "name": "Dr Mrityunjay",
+      "fairness_group": "core",
+      "gender": "male",
       "morning_only": false,
       "night_only": false,
       "available_from": 3,
       "unavailable": [],
-      "max_consecutive_mornings": 1,
+      "max_consecutive_mornings": 99,
       "max_consecutive_nights": 1,
-      "preferred_shifts": "both"
+      "can_work_holidays": true,
+      "can_work_sundays": true,
+      "priority": 1
     }
   ]
 }

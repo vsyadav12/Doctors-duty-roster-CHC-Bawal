@@ -1,3 +1,9 @@
+"""
+database.py
+Hospital Duty Roster Optimizer
+Version 2.0
+"""
+
 import json
 import os
 
@@ -11,9 +17,9 @@ class Database:
 
         path = os.path.join("data", "doctors.json")
 
-        with open(path, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8") as file:
 
-            raw = json.load(f)
+            raw = json.load(file)
 
         doctors = []
 
@@ -23,15 +29,41 @@ class Database:
 
                 Doctor(
 
+                    # Identity
                     name=d["name"],
 
-                    morning_only=d["morning_only"],
+                    # Duty Rules
+                    morning_only=d.get("morning_only", False),
+                    night_only=d.get("night_only", False),
 
-                    night_only=d["night_only"],
+                    available_from=d.get("available_from", 1),
+                    unavailable=d.get("unavailable", []),
 
-                    available_from=d["available_from"],
+                    # Fairness
+                    fairness_group=d.get("fairness_group", "core"),
+                    gender=d.get("gender", "male"),
+                    priority=d.get("priority", 1),
 
-                    unavailable=d["unavailable"]
+                    # Scheduling Rules
+                    max_consecutive_mornings=d.get(
+                        "max_consecutive_mornings",
+                        99
+                    ),
+
+                    max_consecutive_nights=d.get(
+                        "max_consecutive_nights",
+                        1
+                    ),
+
+                    can_work_holidays=d.get(
+                        "can_work_holidays",
+                        True
+                    ),
+
+                    can_work_sundays=d.get(
+                        "can_work_sundays",
+                        True
+                    )
 
                 )
 
