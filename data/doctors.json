@@ -5,49 +5,70 @@
       "morning_only": false,
       "night_only": false,
       "available_from": 1,
-      "unavailable": []
+      "unavailable": [],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 1,
+      "preferred_shifts": "both"
     },
     {
       "name": "Dr Garima",
       "morning_only": true,
       "night_only": false,
       "available_from": 1,
-      "unavailable": []
+      "unavailable": [],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 0,
+      "preferred_shifts": "morning"
     },
     {
       "name": "Dr Ramniwas",
       "morning_only": false,
       "night_only": false,
       "available_from": 4,
-      "unavailable": [10,23]
+      "unavailable": [10, 23],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 1,
+      "preferred_shifts": "both"
     },
     {
       "name": "Dr LC Yadav",
       "morning_only": false,
       "night_only": false,
       "available_from": 1,
-      "unavailable": []
+      "unavailable": [],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 1,
+      "preferred_shifts": "both"
     },
     {
       "name": "Dr Umesh",
       "morning_only": false,
       "night_only": false,
       "available_from": 11,
-      "unavailable": []
+      "unavailable": [],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 1,
+      "preferred_shifts": "both"
     },
     {
       "name": "Dr Pratiksha",
       "morning_only": true,
       "night_only": false,
       "available_from": 1,
-      "unavailable": [3,4,5,7,8,10,14,17,19,20,21,28,29,30,31]
+      "unavailable": [3, 4, 5, 7, 8, 10, 14, 17, 19, 20, 21, 28, 29, 30, 31],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 0,
+      "preferred_shifts": "morning"
     },
     {
       "name": "Dr Mrityunjay",
       "morning_only": false,
       "night_only": false,
       "available_from": 3,
-      "unavailable": []
+      "unavailable": [],
+      "max_consecutive_mornings": 1,
+      "max_consecutive_nights": 1,
+      "preferred_shifts": "both"
     }
   ]
 }
