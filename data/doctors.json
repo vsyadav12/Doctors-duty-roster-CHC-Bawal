@@ -1,0 +1,53 @@
+{
+  "doctors": [
+    {
+      "name": "Dr Himanshu",
+      "morning_only": false,
+      "night_only": false,
+      "available_from": 1,
+      "unavailable": []
+    },
+    {
+      "name": "Dr Garima",
+      "morning_only": true,
+      "night_only": false,
+      "available_from": 1,
+      "unavailable": []
+    },
+    {
+      "name": "Dr Ramniwas",
+      "morning_only": false,
+      "night_only": false,
+      "available_from": 4,
+      "unavailable": [10,23]
+    },
+    {
+      "name": "Dr LC Yadav",
+      "morning_only": false,
+      "night_only": false,
+      "available_from": 1,
+      "unavailable": []
+    },
+    {
+      "name": "Dr Umesh",
+      "morning_only": false,
+      "night_only": false,
+      "available_from": 11,
+      "unavailable": []
+    },
+    {
+      "name": "Dr Pratiksha",
+      "morning_only": true,
+      "night_only": false,
+      "available_from": 1,
+      "unavailable": [3,4,5,7,8,10,14,17,19,20,21,28,29,30,31]
+    },
+    {
+      "name": "Dr Mrityunjay",
+      "morning_only": false,
+      "night_only": false,
+      "available_from": 3,
+      "unavailable": []
+    }
+  ]
+}
